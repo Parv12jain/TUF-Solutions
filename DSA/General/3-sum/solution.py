@@ -1,26 +1,21 @@
-
 class Solution:
-    def threeSum(self, nums: list) -> list[list]:
+    def threeSum(self, nums: list[int]) -> list[list[int]]:
         n = len(nums)
         ans = []
-
         nums.sort()
 
-        for i in range(n):
+        for i in range(n - 2):
 
-            # Skip duplicate values for i
-            if i > 0 and nums[i] == nums[i-1]:
-                continue
-
-            # No triplet can sum to zero if nums[i] > 0
             if nums[i] > 0:
                 break
+
+            if i > 0 and nums[i] == nums[i - 1]:
+                continue
 
             j = i + 1
             k = n - 1
 
             while j < k:
-
                 total_sum = nums[i] + nums[j] + nums[k]
 
                 if total_sum < 0:
@@ -35,11 +30,10 @@ class Solution:
                     j += 1
                     k -= 1
 
-                    # Skip duplicates
-                    while j < k and nums[j] == nums[j-1]:
+                    while j < k and nums[j] == nums[j - 1]:
                         j += 1
 
-                    while j < k and nums[k] == nums[k+1]:
+                    while j < k and nums[k] == nums[k + 1]:
                         k -= 1
 
         return ans

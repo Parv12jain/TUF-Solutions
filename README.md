@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **14** | 0 | 14 | 0 | `2026-11-01` |
+| **14** | 0 | 14 | 0 | `2026-12-25` |
 
 ---
 
@@ -16,7 +16,7 @@
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [21. 3 Sum](./DSA/General/3-sum) | [PY](./DSA/General/3-sum/solution.py) | ⚪ Unspecified | `General` | `2026-11-01` |
+| 0001 | [21. 3 Sum](./DSA/General/3-sum) | [PY](./DSA/General/3-sum/solution.py) | ⚪ Unspecified | `General` | `2026-12-25` |
 | 0002 | [116. Find missing number](./DSA/General/find-missing-number) | [PY](./DSA/General/find-missing-number/solution.py) | ⚪ Unspecified | `General` | `2026-10-25` |
 | 0003 | [706. Intersection of two sorted arrays](./DSA/Arrays/intersection-of-two-sorted-arrays) | [PY](./DSA/Arrays/intersection-of-two-sorted-arrays/solution.py) | ⚪ Unspecified | `Arrays` | `2026-10-25` |
 | 0004 | [83. Majority Element-I](./DSA/General/majority-element-i) | [PY](./DSA/General/majority-element-i/solution.py) | ⚪ Unspecified | `General` | `2026-10-25` |
